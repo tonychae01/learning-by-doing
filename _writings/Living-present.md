@@ -9,7 +9,7 @@ summary:
 
 ---
 
-> Re- Present -ation
+#### Re- Present -ation.
 
 *"World is my representation." - Schopenhauer (1818)*
 
@@ -29,11 +29,12 @@ $r(t)=f(param_1,param_2,param_3,\ldots)$ or as $r(t)=g(h(t)),\ \dot h(t)=f(h(t),
 
 where $h(t)$ is the population state and $u(t)$ is an input from another brain region? In the first expression, the parameters might describe behavior, such as arm velocity, or a property of the visual world, such as the orientation edge detector. The first equation asks which features a neuron is tuned to (params). The second asks how a population’s activity evolves to produce the firing rate we observe.
 
-Lastly, in control theory, as in a state-space representation, the meaning of _representation_ is closely tied to the dynamical-systems perspective. If we think of a biological agent as a dynamical system pursuing “self-preservation” in this consistently changing world, **one question is how it estimates the conditions it needs to regulate to maintain homeostasis.** To estimate the present state $x(t)$ from noisy observations $y(t)$; a problem we call *state estimation* - we can use past information about how the system and the world change. We can predict the current state from the previous estimate, $\hat{x}_{t\mid t-1}=f(\hat{x}_{t-1\mid t-1})$ and this $f$ is what we call a dynamical model. When the new observation $y_t$ arrives, we can use it to update that prediction.
+Lastly, in **control theory**, as in a state-space representation, the meaning of _representation_ is closely tied to the dynamical-systems perspective. If we think of a biological agent as a dynamical system pursuing “self-preservation” in this consistently changing world, **one question is how it estimates the conditions it needs to regulate to maintain homeostasis.** To estimate the present state $x(t)$ from noisy observations $y(t)$; a problem we call *state estimation* - we can use past information about how the system and the world change. We can predict the current state from the previous estimate, $\hat{x}_{t\mid t-1}=f(\hat{x}_{t-1\mid t-1})$ and this $f$ is what we call a dynamical model. When the new observation $y_t$ arrives, we can use it to update that prediction.
 
 > I found it very beautiful that to *accurately perceive the present* (optimal state estimation) is in exact **duality** with identifying the most faithful dynamical system *striving to predict the future* (system identification).
 
 Well, I have many thoughts on the question **_Does a good representation necessarily lead to a good model of the dynamics, and vice versa?_** But I’ll save those for the next post in this series. These questions resonate with Yann LeCun’s work on JEPA and with a question that also comes up in examples like word2vec: what information does a model have to preserve to predict what is missing or what comes next? In neuroscience, how can we infer the dynamics underlying cognition and movement and build more faithful neural foundation models and control complex neural activities that go beyond representing behavioral variables?
+
 
 
 <p align="center">
@@ -41,6 +42,7 @@ Well, I have many thoughts on the question **_Does a good representation necessa
   <br>
   <em>Figure 1. The present of the world and its representation. The black apple marks an event in the world at time $t$. The orange apple marks when a representation of that event becomes available, at $t+\delta$. $\delta$ represents a sensory processing delay.</em>
 </p>
+
 
 
 
@@ -126,9 +128,9 @@ Can something that feels simultaneous to me fall at a slightly different moment 
 
 If the same pair of events can feel simultaneous to one person and slightly off to another, could we deliberately engineer what feels _in sync_?
 
-Here is one thought experiment I have in mind pretty simple. I’d present two stimuli at slightly different times and ask people, on each trial, “In sync or out of sync?” I’d vary the delay and repeat each one several times while recording neural activity. Then I’d ask two questions. First, **at the same physical delay, what differs in a person’s neural activity between trials they call “in sync” and trials they call “out of sync”?** Second, **if I look only at trials that person called “in sync,” can I still tell from their neural activity how far apart the stimuli actually were?**
+Here is one thought experiment I have in mind pretty simple. I’d present two stimuli at slightly different times and ask people, on each trial, “In sync or out of sync?” I’d vary the delay and repeat each one several times while recording neural activity. Then I’d ask two questions. **First**, at the same physical delay, what differs in a person’s neural activity between trials they call “in sync” and trials they call “out of sync”? **Second**, if I look only at trials that person called “in sync,” can I still tell from their neural activity how far apart the stimuli actually were?
 
-That second question is the one I keep coming back to. When someone says “in sync,” how much information about the delay is still **available**, and where in the brain can we read it out? If we could recover the physical delay even on trials that felt simultaneous, that would suggest something I find surprising. **The brain may preserve a difference in timing even when we experience the two signals as belonging to the same moment.**
+That second question is the one I keep coming back to. When someone says “in sync,” how much information about the delay is still **available**, and where in the brain can we read it out? If we could recover the physical delay even on trials that felt simultaneous, that would suggest something I find surprising. *The brain may preserve a difference in timing even when we experience the two signals as belonging to the same moment.*
 
 I.e., can we engineer the time?
 

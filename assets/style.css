@@ -39,6 +39,13 @@ h2.section {
 
 hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 
+/* Keep article media within the available content width. */
+main img,
+main video {
+  max-width: 100%;
+  height: auto;
+}
+
 /* ---------- Top navigation ---------- */
 .site-nav {
   display: flex;

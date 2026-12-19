@@ -1,0 +1,26 @@
+---
+layout: default
+title: Publications
+summary: Publications and selected research projects by Tony Chae.
+permalink: /publications/
+---
+
+{% assign projects = site.data.projects | where: "selected", true %}
+<section>
+  <div class="research-heading">
+    <h1>Publications</h1>
+    {% if projects.size > 0 %}
+      <a href="#selected-projects">Jump to projects <span aria-hidden="true">↓</span></a>
+    {% endif %}
+  </div>
+  {% include research-list.html entries=site.data.publications level=2 %}
+</section>
+
+{% if projects.size > 0 %}
+<section id="selected-projects">
+  <div class="research-heading">
+    <h2>Selected Projects</h2>
+  </div>
+  {% include research-list.html entries=projects level=3 %}
+</section>
+{% endif %}

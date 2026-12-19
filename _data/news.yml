@@ -3,8 +3,19 @@
 # Each item: date (free text) + html (links allowed).
 # ---------------------------------------------------------------------------
 
-- date: "2026"
-  html: "Heading to a PhD in <strong><a href='https://eecs.berkeley.edu/' target='_blank' rel='noopener'>EECS at UC Berkeley</a></strong> this fall."
+- date: "Mar 2027"
+  emoji: "🐭"
+  planned: true
+  html: "Rotation with <a href='https://www.yjjo.org/' target='_blank' rel='noopener'>YoungJu Jo</a>"
+- date: "Jan 2027"
+  emoji: "👨🏻"
+  planned: true
+  html: "Joint rotation with <a href='https://people.eecs.berkeley.edu/~gopala/' target='_blank' rel='noopener'>Gopala Anumanchipalli</a> &amp; <a href='https://changlab.ucsf.edu/' target='_blank' rel='noopener'>Edward Chang</a>"
+- date: "Sep 2026"
+  emoji: "🐒"
+  html: "Joint rotation with <a href='https://neuralengatberkeley.github.io/' target='_blank' rel='noopener'>Preeya Khanna</a> &amp; <a href='https://bouchardlab.lbl.gov/' target='_blank' rel='noopener'>Kristofer Bouchard</a>"
+- date: "Aug 2026"
+  html: "Started my PhD in <strong><a href='https://eecs.berkeley.edu/' target='_blank' rel='noopener'>EECS at UC Berkeley</a></strong>."
 - date: "May 2026"
   html: "Received the <strong><a href='https://www.nsfgrfp.org/' target='_blank' rel='noopener'>NSF Graduate Research Fellowship (GRFP)</a></strong>."
 - date: "May 2026"

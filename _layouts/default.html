@@ -41,11 +41,7 @@
 </head>
 
 <body>
-  <nav class="site-nav">
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <a href="{{ '/#publications' | relative_url }}">Publications</a>
-    <a href="{{ '/writings/' | relative_url }}">Writings</a>
-  </nav>
+  {% include site-nav.html %}
 
   <main>
     {{ content }}

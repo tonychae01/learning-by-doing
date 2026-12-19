@@ -32,11 +32,7 @@
 <body>
   {% assign p = site.data.profile %}
 
-  <nav class="site-nav">
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <a href="{{ '/#publications' | relative_url }}">Publications</a>
-    <a href="{{ '/writings/' | relative_url }}">Writings</a>
-  </nav>
+  {% include site-nav.html %}
 
   <!-- ---------- Intro ---------- -->
   <div class="intro">
@@ -78,37 +74,14 @@
   <h2 class="section">News</h2>
   <ul class="news-list">
     {% for item in site.data.news %}
-      <li><span class="date">{{ item.date }}</span><span>{{ item.html }}</span></li>
+      <li>
+        <span class="date">{{ item.date }}</span>
+        <span{% if item.emoji %} class="news-rotation"{% endif %}>
+          {{ item.html }}{% if item.planned %}&nbsp;<em class="news-planned">(planned)</em>{% endif %}{% if item.emoji %}&nbsp;<span class="news-emoji" aria-hidden="true">{{ item.emoji }}</span>{% endif %}
+        </span>
+      </li>
     {% endfor %}
   </ul>
-  {% endif %}
-
-  <!-- ---------- Publications ---------- -->
-  {% if site.data.publications and site.data.publications.size > 0 %}
-  <h2 class="section" id="publications">Selected publications</h2>
-  {% for pub in site.data.publications %}
-    <div class="pub">
-      <div class="pub-body">
-        <div class="pub-title">
-          {{ pub.title }}
-        </div>
-        <div class="pub-authors">{{ pub.authors }}</div>
-        <div class="pub-venue">{{ pub.venue }}</div>
-        {% if pub.links %}
-        <div class="pub-links">
-          {% for l in pub.links %}<a href="{{ l.url | relative_url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}
-        </div>
-        {% endif %}
-      </div>
-      <div class="pub-thumb">
-        {% if pub.image %}
-          <img src="{{ pub.image | relative_url }}" alt="{{ pub.title }}">
-        {% else %}
-          <div class="pub-badge">{{ pub.badge | default: pub.venue }}</div>
-        {% endif %}
-      </div>
-    </div>
-  {% endfor %}
   {% endif %}
 
   <footer class="site-footer">

@@ -3,7 +3,7 @@
 # ---------------------------------------------------------------------------
 
 name: "Tony Chae"
-role: "Incoming PhD @ UC Berkeley EECS"
+role: "PhD Student @ UC Berkeley EECS"
 # Photo lives in /assets/. Replace with your own headshot.
 photo: "/assets/tony.jpeg"
 
@@ -16,11 +16,11 @@ email_domain: "berkeley dot edu"
 #       <a href="...">text</a> -> blue link, no highlight (for real links)
 bio:
   - >
-    I am an incoming PhD student in Electrical Engineering and Computer Sciences at
+    I am a PhD student in Electrical Engineering and Computer Sciences at
     <a href="https://eecs.berkeley.edu/">UC Berkeley</a>.
   - >
-    I research how data-driven AI and mechanistic approaches can advance our understanding of neural 
-    computation and enable safe control of neural dynamics for bidirectional brain-computer interfaces (BCIs). 
+    I research how data-driven AI and control-theoretical approaches can advance our understanding of neural
+    computation and enable safe control of neural dynamics for bidirectional brain-computer interfaces (BCIs).
     My work centers on three threads: 
     <code>Closed-loop neurostimulation</code>, 
     <code>Neural population dynamics</code>, and 

@@ -1,7 +1,53 @@
-# Projects shown on the Home page (below Selected publications).
-# Keep this to real, built technical work only (research/engineering artifacts).
-# Leadership/affiliations (e.g. Longhorn Neurotech) live in the bio, not here.
-# Essays/philosophy live in Writings.
+# Only projects marked selected appear on the Publications page.
+# Add a thumbnail by setting image to a path such as "/assets/pub/speech.png".
+# A link with no URL displays its icon only.
+
+- title: "“Being Large Doesn’t Mean You Are Important”"
+  subtitle: "Identifying a Feedback-Controllable Subspace in Neural Population Dynamics"
+  period: "Fall 2026"
+  venue: "Rotation project with Preeya Khanna and Kristofer Bouchard"
+  selected: true
+  image:
+  links:
+    - { name: "Project Report", icon: "fa-regular fa-file-pdf", url: "" }
+    - { name: "Code", icon: "fa-brands fa-github", url: "" }
+
+- title: "Auditory Tuning Subspaces in Speech Foundation Models"
+  period: "Fall 2026"
+  authors: "Tony Chae, Stefan Hajduk"
+  selected: true
+  image:
+  links:
+    - { name: "Technical Report", icon: "fa-regular fa-file-pdf", url: "/assets/reports/speech-subspace-technical-report.pdf" }
+    - { name: "Final Report", icon: "fa-regular fa-file-pdf", url: "/assets/reports/speech-subspace-final-report.pdf" }
+    - { name: "Code", icon: "fa-brands fa-github", url: "https://github.com/tonychae01/26Fall_SpeechSubspace" }
+
+- title: "Toward Real-Time Closed-Loop Neural Stimulation via Online Calcium Imaging"
+  period: "Spring 2026"
+  authors: "Tony Chae, Charles Sebesta, Imran Kalhoro, Lief Fenno, David Paydarfar, Joshua Chang"
+  selected: true
+  image:
+  links:
+    - { name: "Poster", icon: "fa-regular fa-file-pdf", url: "/assets/reports/online-calcium-imaging-poster.pdf" }
+
+- title: "Evaluating the Impact of Inhibitory rTMS on Source-Localized BCI Training for Motor Imagery"
+  period: "2025"
+  authors: "Tony Chae, Everett Fletcher, Haoran Niu, Yilin Zhou"
+  selected: true
+  image:
+  links:
+    - { name: "Report", icon: "fa-regular fa-file-pdf", url: "/assets/reports/eeg-rtms-report.pdf" }
+    - { name: "Code", icon: "fa-brands fa-github", url: "https://github.com/tonychae01/EEG-rTMS-Project" }
+
+- title: "Ventilatory Threshold Determination Graphic User Interface (GUI) Software Development"
+  period: "2023"
+  authors: "Tony Sungjin Chae"
+  venue: "NASA Johnson Space Center"
+  venue_logo: "/assets/pub/nasa.png"
+  selected: true
+  image:
+  links:
+    - { name: "Poster", icon: "fa-regular fa-file-pdf", url: "/assets/reports/nasa-ventilatory-threshold-poster.pdf" }
 
 - title: "Keyboard BCI Speller"
   desc: "Calibration-free gaze-to-text speller prototype for brain–computer typing."

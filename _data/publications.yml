@@ -12,8 +12,8 @@
 
 - title: "MtReNIRS: A Self-Supervised Foundation Model for Transferable Neurovascular Representations"
   authors: "Tony Sungjin Chae*, Kleanthis Avramidis, Dimitra Emmanouilidou, Ivan Tashev"
-  venue: "ICASSP-IEEE OJSP track (2026; Under Review)"
-  badge: "Under Review"
+  venue: "ICASSP–IEEE OJSP track (Accepted, 2026)"
+  badge: "Accepted"
   image: "/assets/pub/mtrenirs.png"
   selected: true
   links:

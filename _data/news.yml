@@ -12,7 +12,7 @@
   planned: true
   html: "Joint rotation with <a href='https://people.eecs.berkeley.edu/~gopala/' target='_blank' rel='noopener'>Gopala Anumanchipalli</a> &amp; <a href='https://changlab.ucsf.edu/' target='_blank' rel='noopener'>Edward Chang</a>"
 - date: "Dec 2026"
-  html: "Our paper <a href='https://arxiv.org/abs/2610.36159' target='_blank' rel='noopener'>MtReNIRS</a> was accepted for the <strong>ICASSP–IEEE OJSP track</strong>."
+  html: "Our paper <a href='https://github.com/microsoft/MtReNIRS' target='_blank' rel='noopener'>MtReNIRS</a> was accepted for the <strong>ICASSP–IEEE OJSP track</strong>!"
 - date: "Sep 2026"
   emoji: "🐒"
   html: "Joint rotation with <a href='https://neuralengatberkeley.github.io/' target='_blank' rel='noopener'>Preeya Khanna</a> &amp; <a href='https://bouchardlab.lbl.gov/' target='_blank' rel='noopener'>Kristofer Bouchard</a>"

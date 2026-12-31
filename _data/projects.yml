@@ -9,7 +9,8 @@
   selected: true
   image:
   links:
-    - { name: "Project Report", icon: "fa-regular fa-file-pdf", url: "" }
+    - { name: "Slides", icon: "fa-solid fa-chalkboard", url: "https://drive.google.com/file/d/19-J20IWfdd0uqD0lArEFZEE8hpNHLiLt/view" }
+    - { name: "Report", icon: "fa-regular fa-file-pdf", url: "https://drive.google.com/file/d/1uikR90RCxpVcSxuXb2DeZVjsba1yExXC/view?usp=drive_link" }
     - { name: "Code", icon: "fa-brands fa-github", url: "" }
 
 - title: "Auditory Tuning Subspaces in Speech Foundation Models"

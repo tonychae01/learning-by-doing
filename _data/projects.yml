@@ -1,5 +1,5 @@
 # Only projects marked selected appear on the Publications page.
-# Add a thumbnail by setting image to a path such as "/assets/pub/speech.png".
+# Paired figures use image_secondary with image_layout set to stack or pair.
 # A link with no URL displays its icon only.
 
 - title: "“Being Large Doesn’t Mean You Are Important”"
@@ -7,7 +7,8 @@
   period: "Fall 2026"
   authors: "Tony Chae*, Preeya Khanna, Kristofer Bouchard"
   selected: true
-  image:
+  image: "/assets/projects/fcca.png"
+  image_alt: "Feedback loops and PCA versus FCCA projections during a macaque reaching task"
   links:
     - { name: "Report", icon: "fa-regular fa-file-pdf", url: "https://drive.google.com/file/d/1uikR90RCxpVcSxuXb2DeZVjsba1yExXC/view?usp=drive_link" }
     - { name: "Slide", icon: "fa-regular fa-file-powerpoint", url: "https://drive.google.com/file/d/19-J20IWfdd0uqD0lArEFZEE8hpNHLiLt/view" }
@@ -17,7 +18,9 @@
   period: "Fall 2026"
   authors: "Tony Chae*, Stefan Hajduk*, Alexander Huth"
   selected: true
-  image:
+  image: "/assets/projects/auditory-tuning.png"
+  image_layout: auditory
+  image_alt: "Cochleagram and wav2vec2-base unit responses to the same audio over time"
   links:
     - { name: "Technical Report", icon: "fa-regular fa-file-pdf", url: "/assets/reports/speech-subspace-technical-report.pdf" }
     - { name: "Final Report", icon: "fa-regular fa-file-pdf", url: "/assets/reports/speech-subspace-final-report.pdf" }
@@ -27,7 +30,8 @@
   period: "Spring 2026"
   authors: "Tony Chae*, Charles Sebesta, Imran Kalhoro, Lief Fenno, David Paydarfar, Joshua Chang"
   selected: true
-  image:
+  image: "/assets/projects/calcium-imaging.png"
+  image_alt: "Miniscope recording and stimulation setup with the online calcium imaging pipeline"
   links:
     - { name: "Poster", icon: "fa-regular fa-file-pdf", url: "/assets/reports/online-calcium-imaging-poster.pdf" }
 
@@ -35,7 +39,10 @@
   period: "2025"
   authors: "Tony Chae, Everett Fletcher, Haoran Niu, Yilin Zhou"
   selected: true
-  image:
+  image: "/assets/projects/rtms-localization.png"
+  image_secondary: "/assets/projects/rtms-topographies.png"
+  image_layout: stack
+  image_alt: "EEG channel selection and motor cortex source localization above three scalp maps"
   links:
     - { name: "Report", icon: "fa-regular fa-file-pdf", url: "/assets/reports/eeg-rtms-report.pdf" }
     - { name: "Code", icon: "fa-brands fa-github", url: "https://github.com/tonychae01/EEG-rTMS-Project" }
@@ -46,7 +53,10 @@
   venue: "NASA Johnson Space Center"
   venue_logo: "/assets/pub/nasa.png"
   selected: true
-  image:
+  image: "/assets/projects/nasa-exercise.png"
+  image_secondary: "/assets/projects/nasa-thresholds.png"
+  image_layout: pair
+  image_alt: "An astronaut exercising beside four ventilatory threshold plots from the software"
   links:
     - { name: "Poster", icon: "fa-regular fa-file-pdf", url: "/assets/reports/nasa-ventilatory-threshold-poster.pdf" }
 

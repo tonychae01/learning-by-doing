@@ -6,11 +6,11 @@ permalink: /publications/
 ---
 
 {% assign projects = site.data.projects | where: "selected", true %}
-<section>
+<section id="publications">
   <div class="research-heading">
     <h1>Publications</h1>
     {% if projects.size > 0 %}
-      <a href="#selected-projects">Jump to projects <span aria-hidden="true">↓</span></a>
+      <a href="#selected-projects">Jump to selected projects <span aria-hidden="true">↓</span></a>
     {% endif %}
   </div>
   {% include research-list.html entries=site.data.publications level=2 %}
@@ -24,3 +24,24 @@ permalink: /publications/
   {% include research-list.html entries=projects level=3 %}
 </section>
 {% endif %}
+
+<dialog class="figure-viewer" aria-label="Enlarged figure">
+  <form method="dialog"><button aria-label="Close figure">&times;</button></form>
+  <div class="figure-content" tabindex="0"></div>
+</dialog>
+<script>
+  const viewer = document.querySelector('.figure-viewer');
+  const content = viewer.querySelector('.figure-content');
+  document.querySelectorAll('.figure-trigger').forEach(button => {
+    button.addEventListener('click', () => {
+      const figure = button.querySelector('.figure-art').cloneNode(true);
+      figure.querySelectorAll('img').forEach(image => { image.loading = 'eager'; });
+      content.replaceChildren(figure);
+      viewer.showModal();
+      content.scrollTo(0, 0);
+    });
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+</script>

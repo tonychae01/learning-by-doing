@@ -34,7 +34,15 @@
     {% if entry.image or entry.badge %}
       <div class="pub-thumb">
         {% if entry.image %}
-          <img src="{{ entry.image | relative_url }}" alt="{{ entry.title | escape }}">
+          <button type="button" class="figure-trigger" aria-haspopup="dialog"
+                  aria-label="Enlarge figure: {{ entry.image_alt | default: entry.title | escape }}">
+            <span class="figure-art{% if entry.image_layout %} figure-art--{{ entry.image_layout }}{% endif %}">
+              <img src="{{ entry.image | relative_url }}" loading="lazy" alt="{{ entry.image_alt | default: entry.title | escape }}">
+              {% if entry.image_secondary %}
+                <img src="{{ entry.image_secondary | relative_url }}" loading="lazy" alt="">
+              {% endif %}
+            </span>
+          </button>
         {% else %}
           <div class="pub-badge">{{ entry.badge | escape }}</div>
         {% endif %}

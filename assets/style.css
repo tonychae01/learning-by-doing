@@ -199,12 +199,57 @@ main video {
   width: 100%;
   min-height: 120px;
 }
-.pub-thumb img {
-  display: block;
+#publications .pub-thumb img {
+  justify-self: center;
+  width: auto;
   max-width: 100%;
   max-height: 180px;
   object-fit: contain;
 }
+.figure-trigger {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.figure-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.figure-art {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  line-height: 0;
+}
+.figure-art img { display: block; width: 100%; height: auto; }
+.figure-trigger .figure-art--auditory img { aspect-ratio: 11 / 6; }
+/* Match the scalp maps' diameters and account for the lower row's color bar. */
+.figure-art--stack img:first-child { width: 79%; margin-left: 5%; }
+/* The chart has more white space above and below than the astronaut photo. */
+.figure-art--pair {
+  grid-template-columns: minmax(0, .677fr) minmax(0, 1.52fr);
+  gap: 2%;
+}
+.figure-viewer {
+  width: min(94vw, 1120px);
+  max-height: 94vh;
+  padding: 0 1rem 1rem;
+  border: none;
+  border-radius: 6px;
+}
+.figure-viewer::backdrop { background: rgb(15 23 42 / 65%); }
+.figure-viewer form { text-align: right; }
+.figure-content { overflow: auto; max-height: calc(94vh - 4rem); }
+.figure-viewer button {
+  border: 0;
+  background: none;
+  color: var(--fg);
+  font: 1.6rem/1.6 Arial, sans-serif;
+  cursor: pointer;
+}
+.figure-viewer .figure-art { margin: auto; max-width: 108vh; }
+.figure-viewer .figure-art--stack { max-width: min(100vh, 750px); }
+.figure-viewer .figure-art--pair { max-width: 900px; }
+.figure-viewer .figure-art--auditory { max-width: none; }
 .pub-badge {
   display: flex;
   align-items: center;
@@ -364,6 +409,8 @@ footer.site-footer a:hover { color: var(--accent); }
   .news-list .date { font-size: .95rem; }
   .pub { grid-template-columns: 1fr; gap: 1rem; }
   .pub-thumb { order: -1; max-width: 360px; min-height: 0; justify-self: center; }
+  .figure-viewer .figure-art { min-width: 42rem; }
+  .figure-viewer .figure-art--auditory { min-width: 62rem; }
   .pub-links { font-size: .875rem; gap: .35rem; }
   .pub-links a { padding: .22rem .35rem; gap: .25rem; }
 }

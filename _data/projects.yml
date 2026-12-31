@@ -5,17 +5,16 @@
 - title: "“Being Large Doesn’t Mean You Are Important”"
   subtitle: "Identifying a Feedback-Controllable Subspace in Neural Population Dynamics"
   period: "Fall 2026"
-  venue: "Rotation project with Preeya Khanna and Kristofer Bouchard"
+  authors: "Tony Chae*, Preeya Khanna, Kristofer Bouchard"
   selected: true
   image:
   links:
-    - { name: "Slides", icon: "fa-solid fa-chalkboard", url: "https://drive.google.com/file/d/19-J20IWfdd0uqD0lArEFZEE8hpNHLiLt/view" }
     - { name: "Report", icon: "fa-regular fa-file-pdf", url: "https://drive.google.com/file/d/1uikR90RCxpVcSxuXb2DeZVjsba1yExXC/view?usp=drive_link" }
-    - { name: "Code", icon: "fa-brands fa-github", url: "" }
+    - { name: "Slide", icon: "fa-regular fa-file-powerpoint", url: "https://drive.google.com/file/d/19-J20IWfdd0uqD0lArEFZEE8hpNHLiLt/view" }
 
 - title: "Auditory Tuning Subspaces in Speech Foundation Models"
   period: "Fall 2026"
-  authors: "Tony Chae, Stefan Hajduk"
+  authors: "Tony Chae*, Stefan Hajduk*, Alexander Huth"
   selected: true
   image:
   links:
@@ -25,7 +24,7 @@
 
 - title: "Toward Real-Time Closed-Loop Neural Stimulation via Online Calcium Imaging"
   period: "Spring 2026"
-  authors: "Tony Chae, Charles Sebesta, Imran Kalhoro, Lief Fenno, David Paydarfar, Joshua Chang"
+  authors: "Tony Chae*, Charles Sebesta, Imran Kalhoro, Lief Fenno, David Paydarfar, Joshua Chang"
   selected: true
   image:
   links:

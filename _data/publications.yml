@@ -53,6 +53,7 @@
   authors: "Tony Sungjin Chae*, Kyuin Chae"
   venue: "OSF Preprints (2025)"
   image: "/assets/pub/philosophy-bci.jpg"
+  image_layout: portrait
   badge: "OSF '25"
   links:
     - { name: "Article", url: "https://osf.io/preprints/osf/hgajv_v1" }

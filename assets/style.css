@@ -409,6 +409,7 @@ footer.site-footer a:hover { color: var(--accent); }
   .news-list .date { font-size: .95rem; }
   .pub { grid-template-columns: 1fr; gap: 1rem; }
   .pub-thumb { order: -1; max-width: 360px; min-height: 0; justify-self: center; }
+  #publications .figure-art:not(.figure-art--portrait) img { width: 100%; max-height: none; }
   .figure-viewer .figure-art { min-width: 42rem; }
   .figure-viewer .figure-art--auditory { min-width: 62rem; }
   .pub-links { font-size: .875rem; gap: .35rem; }
